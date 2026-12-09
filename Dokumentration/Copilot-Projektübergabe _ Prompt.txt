@@ -1,5 +1,0 @@
-Projekt: Fotodokumentation iPhone PWA
-Technologie: HTML, CSS, JavaScript, docx.js, FileSaver.js
-Aktueller Stand: Mehrere Fotos, Vorschau, DOCX-Export mit Bildern, GitHub Pages Veröffentlichung.
-GitHub Pages: https://haemmar.github.io/fotodokumentation/
-Bitte bestehende Funktionen erhalten und Änderungen inkrementell umsetzen.
